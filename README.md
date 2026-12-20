@@ -22,6 +22,7 @@ To get updates later:
 | Plugin | Skill | What it does |
 | --- | --- | --- |
 | `custom-skills` | `commit-message` | Writes a clear git commit message from your staged changes. |
+| `custom-skills` | `grill-me-popups` | grill-me interview, but every question is a clickable popup. Adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT). |
 
 ## Using a skill on claude.ai instead
 
