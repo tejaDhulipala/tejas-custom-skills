@@ -1,0 +1,8 @@
+{
+  "name": "custom-skills",
+  "description": "General-purpose skills: starts with a commit message writer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "tejaDhulipala"
+  }
+}
